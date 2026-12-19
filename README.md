@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Performance Data Warehouse
 
 A beginner-friendly Data Engineering project built with Python, Pandas, SQLite, and Matplotlib.
@@ -283,3 +284,6 @@ Aspiring Data Engineer | Web Developer | AI Enthusiast
 
 ## Verification Code
 WTC-NWCFMBXL
+=======
+# Student-Performance-Data-Warehouse-using-Python
+>>>>>>> 1658821d477d68ca82ff2bf43c925f0f50e53306
